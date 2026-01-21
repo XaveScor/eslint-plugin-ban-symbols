@@ -1,0 +1,25 @@
+{
+  "name": "eslint-plugin-ban-symbols",
+  "version": "0.1.0",
+  "private": true,
+  "description": "",
+  "scripts": {
+    "build": "smartbundle",
+    "test": "vitest"
+  },
+  "exports": "./src/index.ts",
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "packageManager": "pnpm@10.28.1",
+  "devDependencies": {
+    "eslint-vitest-rule-tester": "^3.0.1",
+    "prettier": "^3.8.0",
+    "smartbundle": "^0.14.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.17"
+  },
+  "dependencies": {
+    "eslint": "^9.39.2"
+  }
+}
